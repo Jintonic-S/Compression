@@ -1,0 +1,6 @@
+/home/xz/RiderProjects/Compression/Compression/bin/Debug/Compression.exe
+/home/xz/RiderProjects/Compression/Compression/bin/Debug/Compression.pdb
+/home/xz/RiderProjects/Compression/Compression/obj/Debug/Compression.csproj.AssemblyReference.cache
+/home/xz/RiderProjects/Compression/Compression/obj/Debug/Compression.csproj.CoreCompileInputs.cache
+/home/xz/RiderProjects/Compression/Compression/obj/Debug/Compression.exe
+/home/xz/RiderProjects/Compression/Compression/obj/Debug/Compression.pdb
